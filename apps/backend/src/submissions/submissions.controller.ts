@@ -48,7 +48,7 @@ export async function listSubmissionForProblemHandler(
   req: AuthRequest,
   res: Response
 ) {
-  const problemId = Number(req.params.id)
+  const problemId = Number(req.params.problemId)
   if (!problemId)
     return res.status(400).json({ message: "Problem doesn't exist" })
 
